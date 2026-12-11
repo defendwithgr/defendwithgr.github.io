@@ -43,7 +43,7 @@ Final security governance project for the WiCyS GRC Intensive program, built aro
 
 **Frameworks & Tools**: FIPS 199, NIST SP 800-53, Compyl, NIST RMF
 
-[Read more →](/projects/wicys-grc/) · <a href="/assets/pdf/wicys-grc-certificate.pdf" target="_blank" rel="noopener">Verify certificate →</a>
+[Read more →](/projects/wicys-grc/) · [Verify certificate →](/certificates/wicys-grc/)
 
 ---
 

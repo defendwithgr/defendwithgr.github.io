@@ -22,7 +22,9 @@ As part of the **WiCyS (Women in CyberSecurity) GRC Intensive**, I delivered and
 
 ## Certificate
 
-<img src="/assets/images/certifications/wicys-grc-certificate.jpg" alt="WiCyS GRC Intensive Training Program Certificate — Gayathri Rajamohan" loading="lazy" style="max-width: 100%; border-radius: 8px;" />
+<div class="cert-view" oncontextmenu="return false">
+  <img src="/assets/images/certifications/wicys-grc-certificate.jpg" alt="WiCyS GRC Intensive Training Program Certificate — Gayathri Rajamohan" loading="lazy" draggable="false" />
+</div>
 
 ---
 
