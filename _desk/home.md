@@ -42,6 +42,7 @@ I'm Gayathri Rajamohan, a **Cybersecurity Teaching Assistant at York University*
 ### Recent Activity
 
 #### Latest Projects
+- [VerifAI – Shadow AI Governance Browser Extension](/projects.html) - TTSOpen Hackathon Track Finalist, presented at EY Tower, Toronto
 - [Threat Detection with Amazon GuardDuty](/projects/guardduty/) - Hands-on AWS threat detection and alert triage
 - [NYPD 99th Precinct – Security Governance](/projects/wicys-grc/) - WiCyS GRC Intensive capstone project
 - [VAPT Assessment](/projects/vapt/) - Comprehensive vulnerability assessments and penetration testing
