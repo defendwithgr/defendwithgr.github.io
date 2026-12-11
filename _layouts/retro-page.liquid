@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} | {{ site.first_name }} {{ site.last_name }}</title>
+    <meta name="description" content="{{ site.description | strip_newlines | escape }}">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>{{ site.icon | default: '🛡️' }}</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=VT323&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/css/desktop.css' | relative_url }}">
+  </head>
+
+  <!-- Standalone view of one desktop window, for direct links such as /whoami.html -->
+  <body class="single">
+    <main class="window single-window" role="main">
+      <div class="titlebar">
+        <span class="title">{{ page.window_title | default: page.title }}</span>
+        <span class="controls">
+          <a class="ctl close" href="{{ '/' | relative_url }}" aria-label="Back to desktop" title="Back to desktop">×</a>
+        </span>
+      </div>
+      <div class="window-body prose">
+        {{ content }}
+      </div>
+    </main>
+
+    <footer class="taskbar">
+      <div class="taskbar-items">
+        <a class="task" href="{{ '/' | relative_url }}">← Desktop</a>
+      </div>
+      <div class="taskbar-tray">
+        <span class="tray-text">© 2026 {{ site.first_name }} {{ site.last_name }}</span>
+        <a href="https://www.linkedin.com/in/gayathri-rajamohan/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/defendwithgr" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

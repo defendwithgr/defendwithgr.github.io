@@ -152,6 +152,10 @@ collections:
     output: true
   projects:
     output: true
+  # Pages shown as windows on the desktop home screen (content copied from the
+  # previous terminal-redesign site). Each file keeps its original permalink.
+  desk:
+    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings

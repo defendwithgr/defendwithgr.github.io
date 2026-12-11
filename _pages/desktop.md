@@ -1,7 +1,7 @@
 ---
 layout: desktop
 title: home
-permalink: /desktop/
+permalink: /
 subtitle: SOC Analyst | Cybersecurity Enthusiast
 nav: false
 ---
