@@ -29,6 +29,11 @@ ninja.data = [{
           description: "",
           section: "Desk",handler: () => {
               window.location.href = "/blog.html";
+            },},{id: "desk-certificate-wicys-grc-intensive",
+          title: 'certificate — WiCyS GRC Intensive',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/certificates/wicys-grc/";
             },},{id: "desk-root",
           title: 'root',
           description: "",
