@@ -3,8 +3,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-letter",
+    title: "letter",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
@@ -20,8 +20,17 @@ ninja.data = [{
           section: "News",},{id: "news-worked-at-capgemini-technology-services-bengaluru-india-as-a-associate-consultant",
           title: 'Worked at Capgemini Technology Services, Bengaluru, India as a Associate Consultant.',
           description: "",
+          section: "News",},{id: "news-graduated-from-model-engineering-college-thrikkakara-india-cusat-b-tech-in-cse",
+          title: 'Graduated from Model Engineering College, Thrikkakara, India (CUSAT), B-Tech in CSE',
+          description: "",
           section: "News",},{id: "news-graduated-from-york-university-toronto-canada-post-gradute-in-cybersecurity-operations",
           title: 'Graduated from York University, Toronto, Canada, Post -Gradute in Cybersecurity Operations',
+          description: "",
+          section: "News",},{id: "news-worked-at-kryptos-technologies-chennai-india-as-a-security-operations-center-soc-analyst",
+          title: 'Worked at Kryptos Technologies, Chennai, India as a Security Operations Center(SOC) Analyst',
+          description: "",
+          section: "News",},{id: "news-spamgpt-the-new-face-of-phishing-as-a-service-spamgpt-the-new-face-of-phishing-as-a-service",
+          title: '“SpamGPT:The New Face of Phishing-as-a-Service “. [SpamGPT: The New Face of Phishing-as-a-Service]',
           description: "",
           section: "News",},{id: "news-working-as-part-time-teaching-assistant-at-york-university-toronto-canada-for-cybersecurity-operations-course",
           title: 'Working as Part-time Teaching Assistant at York University, Toronto, Canada for Cybersecurity Operations...',
@@ -31,13 +40,7 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/instagram-clone-article/";
-            },},{id: "news-worked-at-kryptos-technologies-chennai-india-as-a-security-operations-center-soc-analyst",
-          title: 'Worked at Kryptos Technologies, Chennai, India as a Security Operations Center(SOC) Analyst',
-          description: "",
-          section: "News",},{id: "news-spamgpt-the-new-face-of-phishing-as-a-service-spamgpt-the-new-face-of-phishing-as-a-service",
-          title: '“SpamGPT:The New Face of Phishing-as-a-Service “. [SpamGPT: The New Face of Phishing-as-a-Service]',
-          description: "",
-          section: "News",},{id: "news-tryhackme-active-directory-basics-link",
+            },},{id: "news-tryhackme-active-directory-basics-link",
           title: 'TryHackme Active Directory Basics “. 🎉✨ [link]',
           description: "",
           section: "News",},{id: "news-thm-active-directory-hardening-thm-active-directory-hardening",
@@ -48,9 +51,6 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-tryhackme-burp-suite-reapter-walkthrough-tryhackme-burp-suite-reapter-walkthrough",
           title: '“**TryHackme Burp Suite Reapter Walkthrough ** “ [TryHackme Burp Suite Reapter Walkthrough]',
-          description: "",
-          section: "News",},{id: "news-graduated-from-model-engineering-college-thrikkakara-india-cusat-b-tech-in-cse",
-          title: 'Graduated from Model Engineering College, Thrikkakara, India (CUSAT), B-Tech in CSE',
           description: "",
           section: "News",},{id: "news-why-smart-security-aware-people-still-fall-for-phishing",
           title: 'Why Smart, Security-Aware People Still Fall for Phishing?',
