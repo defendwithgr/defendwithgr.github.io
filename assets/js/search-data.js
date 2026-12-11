@@ -3,8 +3,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-letter",
-    title: "letter",
+    id: "nav-home",
+    title: "home",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
@@ -14,6 +14,76 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
+            },},{id: "desk-ai-vs-zero-trust-the-twin-pillars-of-cybersecurity-defense-in-2025",
+          title: 'AI vs. Zero Trust: The Twin Pillars of Cybersecurity Defense in 2025',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/blog/ai-vs-zero-trust-2025.html";
+            },},{id: "desk-awards",
+          title: 'awards',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/awards.html";
+            },},{id: "desk-blog",
+          title: 'blog',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/blog.html";
+            },},{id: "desk-root",
+          title: 'root',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/home.html";
+            },},{id: "desk-someone-cloned-my-father-39-s-instagram-then-they-did-it-again",
+          title: 'Someone Cloned My Father&amp;#39;s Instagram. Then They Did It Again.',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/blog/instagram-clone-article.html";
+            },},{id: "desk-windows-server-amp-active-directory-home-lab",
+          title: 'Windows Server &amp;amp; Active Directory Home Lab',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/projects/azure-homelab/";
+            },},{id: "desk-threat-detection-with-amazon-guardduty",
+          title: 'Threat Detection with Amazon GuardDuty',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/projects/guardduty/";
+            },},{id: "desk-capstone-cyber-operations-response-plan",
+          title: 'Capstone – Cyber Operations Response Plan',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/projects/incident-response/";
+            },},{id: "desk-vulnerability-assessment-amp-penetration-testing-vapt",
+          title: 'Vulnerability Assessment &amp;amp; Penetration Testing (VAPT)',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/projects/vapt/";
+            },},{id: "desk-nypd-99th-precinct-security-governance",
+          title: 'NYPD 99th Precinct – Security Governance',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/projects/wicys-grc/";
+            },},{id: "desk-projects",
+          title: 'projects',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/projects.html";
+            },},{id: "desk-resume",
+          title: 'resume',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/resume.html";
+            },},{id: "desk-whoami",
+          title: 'whoami',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/whoami.html";
+            },},{id: "desk-why-smart-security-aware-people-still-fall-for-phishing",
+          title: 'Why Smart, Security-Aware People Still Fall for Phishing?',
+          description: "",
+          section: "Desk",handler: () => {
+              window.location.href = "/blog/why-smart-people-fall-for-phishing.html";
             },},{id: "news-paper-ai-vs-zero-trust-the-twin-pillars-of-cybersecurity-defense-in-2025-link",
           title: 'Paper “AI vs. Zero Trust: The Twin Pillars of Cybersecurity Defense in 2025...',
           description: "",
